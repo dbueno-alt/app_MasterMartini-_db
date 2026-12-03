@@ -4,8 +4,7 @@
 **Master Martini** (Aplicacion Android desarrollada en Kotlin y Jetpack Compose para la Evaluacion Parcial 4 de *Desarrollo de Aplicaciones Moviles* - DSY1105).
 
 ## 2. Integrantes
-* [Nombre y Apellido Integrante 1]
-* [Nombre y Apellido Integrante 2]
+* Daniel Bueno (Desarrollador individual)
 
 ## 3. Funcionalidades
 * Autenticacion y gestion de sesion de usuario con control de acceso por rol.
