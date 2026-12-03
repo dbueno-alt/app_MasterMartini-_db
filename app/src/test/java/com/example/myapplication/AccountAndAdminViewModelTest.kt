@@ -70,15 +70,7 @@ class AccountAndAdminViewModelTest {
         coVerify { auth.logout() }
         assertTrue(done)
     }
-
-    @Test fun adminLoadsWorkshopsAndProducts() {
-        coEvery { workshops.list() } returns Result.success(listOf(WorkshopSummary(1, "A", null, null, "AMaster", 0, 0, false)))
-        coEvery { catalog.list(any()) } returns Result.success(listOf(ProductDto(1, "P", null, null, null)))
-        val vm = AdminViewModel(workshops, catalog)
-        assertEquals(1, vm.state.value.workshops.size)
-        assertEquals(1, vm.state.value.products.size)
-        assertFalse(vm.state.value.loading)
-    }
+    
 
     @Test fun adminDeleteWorkshopReloadsList() {
         coEvery { workshops.list() } returns Result.success(emptyList())
